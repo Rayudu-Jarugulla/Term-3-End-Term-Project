@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "public": "y",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  },
+  "auth": {
+    "providers": {
+      "anonymous": true,
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Ai Study Companion",
+        "supportEmail": "sai.25bcs10260@sst.scaler.com"
+      }
+    }
+  }
+}

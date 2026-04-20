@@ -1,0 +1,45 @@
+type User @table {
+  displayName: String!
+  createdAt: Timestamp!
+  email: String
+  photoUrl: String
+  academicLevel: String
+}
+
+type StudySubject @table {
+  user: User!
+  name: String!
+  createdAt: Timestamp!
+  description: String
+  goal: String
+}
+
+type StudySession @table {
+  user: User!
+  studySubject: StudySubject!
+  startTime: Timestamp!
+  endTime: Timestamp!
+  durationMinutes: Int!
+  createdAt: Timestamp!
+  notes: String
+  conceptReviewed: String
+}
+
+type AIInteraction @table {
+  user: User!
+  studySubject: StudySubject
+  prompt: String!
+  response: String!
+  interactionType: String!
+  createdAt: Timestamp!
+}
+
+type StudyGoal @table {
+  user: User!
+  studySubject: StudySubject
+  description: String!
+  targetDate: Date!
+  status: String!
+  createdAt: Timestamp!
+  achievedDate: Date
+}
